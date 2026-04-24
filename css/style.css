@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background: linear-gradient(to right, #3d2b1f, #6f4e37); 
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.menu {
+    display: flex;
+    gap: 30px; 
+}
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+.hero {
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-image: url(https://canva.link/sbeayzdqo7gadyq);
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+.hero-content h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: #d4a373;
+    color: #3d2b1f;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.benefits {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 60px 5%;
+    background: linear-gradient(to bottom, #fefae0, #faedcd); 
+}
+.card {
+    flex: 1;
+    min-width: 280px;
+    padding: 40px;
+    background: linear-gradient(135deg, #6f4e37, #8b5e3c);
+    color: white;
+    border-radius: 15px;
+    text-align: center;
+}
+.experience {
+    display: flex;
+    align-items: center;
+    padding: 60px 5%;
+    background: linear-gradient(to right, #faedcd, #d4a373);
+    gap: 40px;
+}
+.experience div {
+    flex: 1;
+}
+.experience img {
+    width: 100%;
+    border-radius: 10px;
+}
+.cta {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 80px 20px;
+    background: linear-gradient(to top, #3d2b1f, #d4a373);
+    color: white;
+    gap: 25px;
+}
+.btn-cta {
+    padding: 15px 40px;
+    font-size: 1.2rem;
+    background-color: #fefae0;
+    border: none;
+    cursor: pointer;
+    border-radius: 30px;
+    font-weight: bold;
+}
+.footer {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 40px;
+    background: linear-gradient(to right, #1a120b, #3d2b1f);
+    color: #d4a373;
+    gap: 10px;
+}
+@media (max-width: 768px) {
+    .experience {
+        flex-direction: column;
+    }
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+.social{
+    display: flex;
+    justify-content: space-evenly;
+    padding: 15px;
+    border-radius: 5px;
+}
