@@ -14,15 +14,39 @@
     position: sticky;
     top: 0;
     z-index: 1000;
+    font-size: 20px;
+}
+.logo{
+    transition: transform .45s ease;
+    gap:10px;
+    transition:.4s;
+}
+.logo:hover{
+    transform: scale(1.2);
 }
 .menu {
     display: flex;
     gap: 30px; 
+    margin-left:30px;
+    text-decoration:none;
+    color:white;
+    font-weight:600;
+    position:relative;
 }
-.menu a {
+.menu a::after {
     color: white;
-    text-decoration: none;
     font-weight: bold;
+    content:'';
+    position:absolute;
+    left:0;
+    bottom:-6px;
+    width:0%;
+    height:3px;
+    background:var(--primary);
+    transition:.3s;
+}
+.menu a:hover::after{
+    width:100%
 }
 .hero {
     height: 80vh;
@@ -30,14 +54,16 @@
     justify-content: center;
     align-items: center;
     text-align: center;
-    background-image: url(https://canva.link/sbeayzdqo7gadyq);
+    background-image: url('/img/cafearomaandino.png');
     background-size: cover;
     background-position: center;
     color: white;
 }
 .hero-content h1 {
+    color: rgb(9, 43, 31);
     font-size: 3rem;
     margin-bottom: 20px;
+    padding: 240PX;
 }
 .btn {
     display: inline-block;
@@ -48,6 +74,11 @@
     text-decoration: none;
     border-radius: 5px;
     font-weight: bold;
+    cursor: pointer;
+    transition: background-color .35s ease;
+}
+.btn:hover{
+    background-color: rgb(27, 112, 77);
 }
 .benefits {
     display: flex;
@@ -97,6 +128,11 @@
     cursor: pointer;
     border-radius: 30px;
     font-weight: bold;
+    cursor: pointer;
+    transition: background-color .35s ease;
+}
+.btn-cta:hover{
+    background-color: rgb(19, 109, 38);
 }
 .footer {
     display: flex;
